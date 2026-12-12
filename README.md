@@ -2,7 +2,7 @@
 
 **Module :** XTI107 – Bases de données 1 : Concepts de base (EFREI)
 **Partie 1 :** Modèle Conceptuel de Données (MCD) – méthode MERISE
-**Groupe :** _Nom Prénom 1_ – _Nom Prénom 2_ – _Nom Prénom 3_
+**Groupe :** Tibo et Dachi
 
 ---
 
